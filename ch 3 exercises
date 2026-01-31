@@ -1,0 +1,76 @@
+1)
+# ask the user for a number 1-7 corresponding to days of the week
+# if tey enter outside of the range, show an error
+day1 = 1
+day2 = 2
+day3 = 3
+day4 = 4
+day5 = 5
+day6 = 6
+day7 = 7
+
+# have the user enter a number
+number = int(input('Enter a number 1-7 to correspond with today: '))
+
+# determine the day
+if number==day1:
+    print('Today is Monday.')
+else:
+    if number==day2:
+        print('Today is Tuesday.')
+    else:
+        if number==day3:
+            print('Today is Wednesday.')
+        else:
+            if number==day4:
+                print('Today is Thursday.')
+            else:
+                if number==day5:
+                    print('Today is Friday.')
+                else:
+                    if number==day6:
+                        print('Today is Saturday.')
+                    else:
+                        if number==day7:
+                            print('Today is Sunday.')
+                        else:
+                            if number<1 or number>7:
+                                print('Error: Enter a number between 1 and 7.')
+
+2)
+# get the area of two rectangles
+length1 = int(input('What is the length of the first rectangle? '))
+width1 = int(input('What is the width of the first rectangle? '))
+
+area1 = length1*width1
+
+length2 = int(input('What is the length of the second rectangle? '))
+width2 = int(input('What is the width of the second rectangle? '))
+
+area2 = length2*width2
+
+#now, compare the areas
+if area1==area2:
+    print('The areas are the same.')
+else:
+    if area1>area2:
+        print('The area of the first rectangle is greater.')
+    else:
+        if area1<area2:
+            print('The area of the second rectangle is greater.')
+
+3)
+# ask a person's age, then classify it
+age = float(input('How old are you? '))
+
+if age<=1:
+    print('You are an infant.')
+else:
+    if age>1 and age<13:
+        print('You are a child.')
+    else:
+        if age>=13 and age<20:
+            print('You are a teenager.')
+        else:
+            if age>=20:
+                print('You are an adult.')
