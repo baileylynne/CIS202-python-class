@@ -1,0 +1,85 @@
+1)
+name = 'Bailey Lynne'
+address = '123 Sesame St, Huntsville, AL 35803'
+phone = '256.123.4567'
+major = 'Comp Sci'
+print(f'Name: {name}, '+
+      f'Address: {address}, '+
+      f'Phone Number: {phone}, '+
+      f'College Major: {major}')
+
+2)
+total_sales= float(input('Enter the projected amount of total sales: '))
+annual_profit = total_sales * 0.77
+print(f'Annual Profit is expected to be {annual_profit:.2f}')
+
+3)
+square_feet = float(input('Enter the total square feet in a tract of land: '))
+acres = square_feet/43560
+print(f'The land entered has an acreage of {acres}.')
+
+4)
+price1 = float(input('Enter the price of item 1: '))
+price2 = float(input('Enter the price of item 2: '))
+price3 = float(input('Enter the price of item 3: '))
+price4 = float(input('Enter the price of item 4: '))
+price5 = float(input('Enter the price of item 5: '))
+subtotal = price1+price2+price3+price4+price5
+sales_tax = subtotal*0.09
+total = subtotal+sales_tax
+print(f'Subtotal: ${subtotal:,.2f}')
+print(f'Sales tax: ${sales_tax:,.2f}')
+print(f'Total: ${total:,.2f}')
+
+5)
+# a car is travelling 70 mph
+# we need to figure out time for distance
+# distance = speed * time
+SPEED = 70
+time = 6
+print(f'The distance the car will travel in 6 hours is {SPEEDtime} miles.')
+time = 10
+print(f'The distance the car will travel in 10 hours is {SPEEDtime} miles.')
+time = 15
+print(f'The distance the car will travel in 15 hours is {SPEEDtime} miles.')
+
+6)
+# we are calculating state and county sales tax
+STATE = 0.05
+COUNTY = 0.025
+purchase = float(input('What is the amount of the purchase? '))
+print(f'The purchase amount is ${purchase}.')
+state_tax = STATEpurchase
+print(f'The state sales tax is ${state_tax:.2f}.')
+county_tax = COUNTYpurchase
+print(f'The county sales tax is ${county_tax:.2f}.')
+total_tax = state_tax + county_tax
+print(f'The total sales tax is ${total_tax:.2f}.')
+total = purchase + total_tax
+print(f'Your total today is ${total:.2f}.')
+
+7)
+# make a program that calculates miles per gallon
+# mpg = miles driven / gallons of gas used
+miles = float(input('How many miles were driven? '))
+gam = float(input('How many gallons of gas were used? '))
+print(f'Your miles per gallon is {miles/gas}.')
+
+8)
+# we are calculating tax, tip, and total
+food_cost = float(input('How much was your meal today? '))
+print(f'Your food cost is ${food_cost:.2f}.')
+SALES_TAX = 0.07
+tax = food_costSALES_TAX
+print(f'Your tax will be ${tax:.2f}')
+tip = food_cost0.18
+print(f'Your 18% tip will be ${tip:.2f}.')
+total=food_cost+tax+tip
+print(f'Your total today will be ${total:.2f}.')
+
+9)
+# convert temperatures from celcius to fahrenheit
+F=(9/5)C+32
+celcius_temp = float(input('What is the temperature in Celcuis? '))
+fahrenheit_temp = (9/5)celcius_temp+32
+print(f'The temperature in Fahrenheit is {fahrenheit_temp:.1f} degrees.')
